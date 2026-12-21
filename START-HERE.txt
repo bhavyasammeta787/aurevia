@@ -1,0 +1,25 @@
+AUREVIA  |  AI Enhanced Smart Transit Monitoring System
+
+WINDOWS
+1. Extract the entire ZIP. Install Node.js 24 if needed from https://nodejs.org/
+2. Open Aurevia and double-click Start-Aurevia.cmd. No npm install is needed.
+3. Keep the terminal open. If your browser doesn't open, visit http://127.0.0.1:5173/
+4. Press Ctrl+C in the terminal to stop the local site.
+
+MAC OR LINUX
+From the extracted Aurevia folder, run node start.mjs with Node.js 24 installed.
+Open http://127.0.0.1:5173/ in a modern browser.
+
+ANDROID
+Use Aurevia.apk included at the top level of the ZIP. This offline test build
+requires Android 8 or newer with an up-to-date Android System WebView.
+No website, computer, login or Node.js is required for the Android app.
+
+TRY IT
+Choose Gudivada to Gudlavalleru or use By bus number and search 6557.
+Select bus opens My bus. Change bus returns to the search results.
+A reload starts a new search. No bus is preselected.
+The timetable is a community snapshot. Verify real trips with APSRTC.
+The sensors and training history start with simulated values.
+Tickets and passes open the official APSRTC websites for completion.
+For Blynk setup, model details and rebuilding the code, see README.md.
